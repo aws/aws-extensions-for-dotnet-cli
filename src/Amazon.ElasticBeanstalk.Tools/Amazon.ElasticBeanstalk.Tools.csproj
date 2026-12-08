@@ -30,9 +30,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="AWSSDK.ElasticBeanstalk" Version="4.0.4.5" />
-    <PackageReference Include="AWSSDK.IdentityManagement" Version="4.0.10.5" />
-    <PackageReference Include="AWSSDK.S3" Version="4.0.24.4" />
+    <PackageReference Include="AWSSDK.ElasticBeanstalk" Version="4.1.0.3" />
+    <PackageReference Include="AWSSDK.IdentityManagement" Version="4.1.5" />
+    <PackageReference Include="AWSSDK.S3" Version="4.1.4" />
   </ItemGroup>
   
   <PropertyGroup>
