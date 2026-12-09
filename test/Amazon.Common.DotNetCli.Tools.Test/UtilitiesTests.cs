@@ -36,7 +36,9 @@ namespace Amazon.Common.DotNetCli.Tools.Test
         [Fact]
         public void TestExecuteShellCommandFail()
         {
-            var result = Utilities.ExecuteShellCommand(null, FindDotnetProcess(), "DoesnotExist.dll");
+            // ExecuteShellCommand collects stdout and stderr lines from two threads into one StringBuilder, which can crash the
+            // test host when a command writes to both. "dotnet DoesnotExist.dll" did that; this command only writes to stdout.
+            var result = Utilities.ExecuteShellCommand(null, FindDotnetProcess(), "build DoesnotExist.csproj");
             Assert.Equal(1, result.ExitCode);
         }
 
