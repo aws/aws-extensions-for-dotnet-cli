@@ -1,3 +1,13 @@
+## Release 2026-12-09
+
+### Amazon.Lambda.Tools (7.1.0)
+* The `deploy-function` and `update-function-config` commands now validate that `--durable-execution-timeout` is specified when configuring a durable function. Previously, supplying only `--durable-retention-period` produced a durable configuration with no execution timeout that the Lambda service rejects; the tools now fail fast with a clear message instead.
+* Updated the AWS SDK for .NET dependencies to version 4.1
+### Amazon.ECS.Tools (5.1.0)
+* Updated the AWS SDK for .NET dependencies to version 4.1
+### Amazon.ElasticBeanstalk.Tools (6.1.0)
+* Updated the AWS SDK for .NET dependencies to version 4.1
+
 ## Release 2026-06-30
 
 ### Amazon.Lambda.Tools (7.0.0)
