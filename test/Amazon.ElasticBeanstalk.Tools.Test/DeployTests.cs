@@ -28,6 +28,8 @@ using Amazon.Runtime;
 
 namespace Amazon.ElasticBeanstalk.Tools.Test
 {
+    // These tests publish TestBeanstalkWebApp to the same folder, which is deleted before each publish, so they can't run in parallel.
+    [Collection("TestBeanstalkWebApp")]
     public class DeployTests
     {
         [Fact()]

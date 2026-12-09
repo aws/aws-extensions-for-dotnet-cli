@@ -505,6 +505,12 @@ namespace Amazon.Lambda.Tools.Test
 
         public LayerTestsFixture()
         {
+            // "dotnet store" starts MSBuild worker nodes that outlive it and inherit its redirected output pipes.
+            // The publish layer command waits for those pipes to close, which stalled each layer test for the
+            // ~15 minute idle lifetime of the nodes. The processes started by these tests inherit these settings.
+            System.Environment.SetEnvironmentVariable("MSBUILDDISABLENODEREUSE", "1");
+            System.Environment.SetEnvironmentVariable("DOTNET_CLI_USE_MSBUILD_SERVER", "0");
+
             this.CFClient = new AmazonCloudFormationClient(RegionEndpoint.USEast1);
             this.S3Client = new AmazonS3Client(RegionEndpoint.USEast1);
             this.LambdaClient = new AmazonLambdaClient(RegionEndpoint.USEast1);
