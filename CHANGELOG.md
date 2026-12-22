@@ -1,3 +1,12 @@
+## Release 2026-12-22
+
+### Amazon.ElasticBeanstalk.Tools (6.1.1)
+* Include README.md in the published NuGet package.
+### Amazon.Lambda.Tools (7.1.1)
+* Include README.md in the published NuGet package.
+### Amazon.ECS.Tools (5.1.1)
+* Include README.md in the published NuGet package.
+
 ## Release 2026-12-09
 
 ### Amazon.Lambda.Tools (7.1.0)
