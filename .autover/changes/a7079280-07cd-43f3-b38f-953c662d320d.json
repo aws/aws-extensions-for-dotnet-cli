@@ -1,0 +1,11 @@
+{
+  "Projects": [
+    {
+      "Name": "Amazon.Lambda.Tools",
+      "Type": "Patch",
+      "ChangelogMessages": [
+        "Fixed publish-layer failing to find artifact.xml when the function architecture is x86_64"
+      ]
+    }
+  ]
+}
