@@ -1,3 +1,8 @@
+## Release 2026-12-28
+
+### Amazon.Lambda.Tools (7.1.2)
+* Fixed publish-layer failing to find artifact.xml when the function architecture is x86_64
+
 ## Release 2026-12-22
 
 ### Amazon.ElasticBeanstalk.Tools (6.1.1)
